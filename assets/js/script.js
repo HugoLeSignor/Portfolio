@@ -56,7 +56,7 @@
     fr: el.firstChild.data,
     en: el.dataset.en,
   }))
-  const attributes = ['alt', 'aria-label'].flatMap((name) =>
+  const attributes = ['alt', 'aria-label', 'href'].flatMap((name) =>
     [...document.querySelectorAll(`[data-en-${name}]`)].map((el) => ({
       el,
       name,

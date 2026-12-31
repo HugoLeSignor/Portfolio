@@ -1,359 +1,182 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hugo Le Signor - Développeur web</title>
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="assets/images/favicon/site.webmanifest">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hugo Le Signor, développeur web PHP et Symfony</title>
+  <meta name="description" content="Portfolio de Hugo Le Signor, développeur web full-stack en Dordogne. Projets Symfony, PHP et JavaScript&nbsp;: GameVault, Darkest Fight Arena.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hugo Le Signor, développeur web">
+  <meta property="og:description" content="Projets Symfony, PHP et JavaScript, du modèle de données à l’interface.">
+  <meta property="og:url" content="https://hugolesignor.github.io/Portfolio/">
+  <meta name="theme-color" content="#ffbd59">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
-    <header class="header">
-        <a class="header__logo" id="logo-toggle">
-            <span class="header__logo-text">HLS</span>
-            <span class="header__logo-burger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </span>
-        </a>
-        <nav class="header__navigation" id="navigation-principale">
-            <a href="#accueil">Accueil</a>
-            <a href="#a-propos">À propos</a>
-            <a href="#competences">Compétences</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </nav>
+  <a class="skip" href="#projets" data-en="Skip to projects">Aller aux projets</a>
+
+  <div class="hero" id="accueil">
+    <header class="wrap top">
+      <a href="#accueil">Hugo Le Signor</a>
+      <nav aria-label="Navigation principale" data-en-aria-label="Main navigation">
+        <ul>
+          <li><a href="#projets" data-en="Projects">Projets</a></li>
+          <li><a href="#a-propos" data-en="About">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="assets/pdf/CV_Hugo_Le_Signor.pdf" target="_blank" rel="noopener">CV</a></li>
+        </ul>
+      </nav>
+      <button class="lang" type="button" data-lang-toggle lang="en" aria-label="Switch to English">English</button>
     </header>
 
-    <main>
-        <section id="accueil" class="hero container">
-            <h1>HUGO LE SIGNOR</h1>
-            <p>Développeur web</p>
-            <div class="hero__buttons">
-                <a href="#contact" class="hero__cta-button">Me contacter</a>
-                <a href="assets/pdf/CV_Hugo_Le_Signor.pdf" target="_blank" class="hero__cta-button">Mon CV</a>
-            </div>
-        </section>
-        <section id="a-propos" class="about section container">
-            <h2>À propos</h2>
-            <div class="about__content">
-                <div class="about__text">
-                    <p>Passionné par le développement web et les nouvelles technologies, j'ai débuté mon parcours dans
-                        l'univers du code avec curiosité et détermination.</p>
+    <div class="wrap">
+      <h1>Hugo Le&nbsp;Signor</h1>
+      <p class="lead" data-en="Full-stack web developer based in Dordogne, France. I build complete Symfony applications, from the data model to the interface.">Développeur web full-stack en Dordogne. Je construis des applications Symfony complètes, du modèle de données à l’interface.</p>
 
-                    <p>Actuellement Étudiant en formation full-stack à la Talis Business School, j'apprend
-                        différentes langues et frameworks HTML, CSS, Sass, Tailwind, WordPress, Symfony, PHP, MySQL,
-                        JavaScript et React.</p>
+      <!-- Un clavier par langue : style.css affiche celui qui correspond à <html lang> -->
+      <div class="board" data-layout="azerty" role="group" aria-label="Raccourcis du site">
+        <div class="row"><span class="key" data-k="²" aria-hidden="true"><span class="cap"><span>²</span></span></span><span class="key" data-k="&amp;" aria-hidden="true"><span class="cap"><span>&amp;</span></span></span><span class="key" data-k="é" aria-hidden="true"><span class="cap"><span>é</span></span></span><span class="key" data-k="&quot;" aria-hidden="true"><span class="cap"><span>&quot;</span></span></span><span class="key" data-k="&#x27;" aria-hidden="true"><span class="cap"><span>&#x27;</span></span></span><span class="key" data-k="(" aria-hidden="true"><span class="cap"><span>(</span></span></span><span class="key" data-k="-" aria-hidden="true"><span class="cap"><span>-</span></span></span><span class="key" data-k="è" aria-hidden="true"><span class="cap"><span>è</span></span></span><span class="key" data-k="_" aria-hidden="true"><span class="cap"><span>_</span></span></span><span class="key" data-k="ç" aria-hidden="true"><span class="cap"><span>ç</span></span></span><span class="key" data-k="à" aria-hidden="true"><span class="cap"><span>à</span></span></span><span class="key" data-k=")" aria-hidden="true"><span class="cap"><span>)</span></span></span><span class="key" data-k="=" aria-hidden="true"><span class="cap"><span>=</span></span></span><span class="key" data-k="backspace" style="--u:2" aria-hidden="true"><span class="cap"><span>⌫</span></span></span></div>
+        <div class="row"><span class="key" data-k="tab" style="--u:1.5" aria-hidden="true"><span class="cap"><span>Tab</span></span></span><a class="key" data-k="a" href="#a-propos"><span class="cap"><span aria-hidden="true">A</span><small data-en="About">À propos</small></span></a><span class="key" data-k="z" aria-hidden="true"><span class="cap"><span>Z</span></span></span><button class="key" type="button" data-k="e" data-lang-toggle lang="en" aria-label="Switch to English"><span class="cap"><span aria-hidden="true">E</span><small>English</small></span></button><span class="key" data-k="r" aria-hidden="true"><span class="cap"><span>R</span></span></span><span class="key" data-k="t" aria-hidden="true"><span class="cap"><span>T</span></span></span><span class="key" data-k="y" aria-hidden="true"><span class="cap"><span>Y</span></span></span><span class="key" data-k="u" aria-hidden="true"><span class="cap"><span>U</span></span></span><span class="key" data-k="i" aria-hidden="true"><span class="cap"><span>I</span></span></span><span class="key" data-k="o" aria-hidden="true"><span class="cap"><span>O</span></span></span><a class="key" data-k="p" href="#projets"><span class="cap"><span aria-hidden="true">P</span><small data-en="Projects">Projets</small></span></a><span class="key" data-k="^" aria-hidden="true"><span class="cap"><span>^</span></span></span><span class="key" data-k="$" aria-hidden="true"><span class="cap"><span>$</span></span></span><span class="key" style="--u:1.5" aria-hidden="true"><span class="cap"><span></span></span></span></div>
+        <div class="row"><span class="key" style="--u:1.75" aria-hidden="true"><span class="cap"><span>Verr.</span></span></span><span class="key" data-k="q" aria-hidden="true"><span class="cap"><span>Q</span></span></span><span class="key" data-k="s" aria-hidden="true"><span class="cap"><span>S</span></span></span><span class="key" data-k="d" aria-hidden="true"><span class="cap"><span>D</span></span></span><span class="key" data-k="f" aria-hidden="true"><span class="cap"><span>F</span></span></span><a class="key" data-k="g" href="https://github.com/HugoLeSignor" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">G</span><small>GitHub</small></span></a><span class="key" data-k="h" aria-hidden="true"><span class="cap"><span>H</span></span></span><span class="key" data-k="j" aria-hidden="true"><span class="cap"><span>J</span><small data-en="Down">Bas</small></span></span><span class="key" data-k="k" aria-hidden="true"><span class="cap"><span>K</span><small data-en="Up">Haut</small></span></span><a class="key" data-k="l" href="https://www.linkedin.com/in/hugo-le-signor-4335b2353/" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">L</span><small>LinkedIn</small></span></a><span class="key" data-k="m" aria-hidden="true"><span class="cap"><span>M</span></span></span><span class="key" data-k="ù" aria-hidden="true"><span class="cap"><span>ù</span></span></span><span class="key" data-k="*" aria-hidden="true"><span class="cap"><span>*</span></span></span><span class="key" data-k="enter" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Entrée</span></span></span></div>
+        <div class="row"><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>⇧</span></span></span><span class="key" data-k="&lt;" aria-hidden="true"><span class="cap"><span>&lt;</span></span></span><span class="key" data-k="w" aria-hidden="true"><span class="cap"><span>W</span></span></span><span class="key" data-k="x" aria-hidden="true"><span class="cap"><span>X</span></span></span><a class="key" data-k="c" href="#contact"><span class="cap"><span aria-hidden="true">C</span><small>Contact</small></span></a><a class="key" data-k="v" href="assets/pdf/CV_Hugo_Le_Signor.pdf" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">V</span><small data-en="My CV">Mon CV</small></span></a><span class="key" data-k="b" aria-hidden="true"><span class="cap"><span>B</span></span></span><span class="key" data-k="n" aria-hidden="true"><span class="cap"><span>N</span></span></span><span class="key" data-k="," aria-hidden="true"><span class="cap"><span>,</span></span></span><span class="key" data-k=";" aria-hidden="true"><span class="cap"><span>;</span></span></span><span class="key" data-k=":" aria-hidden="true"><span class="cap"><span>:</span></span></span><span class="key" data-k="!" aria-hidden="true"><span class="cap"><span>!</span></span></span><span class="key" style="--u:2.75" aria-hidden="true"><span class="cap"><span>⇧</span></span></span></div>
+        <div class="row"><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Ctrl</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span></span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Alt</span></span></span><span class="key" data-k=" " style="--u:6.25" aria-hidden="true"><span class="cap"><span></span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>AltGr</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Fn</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Menu</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Ctrl</span></span></span></div>
+      </div>
+      <div class="board" data-layout="qwerty" role="group" aria-label="Site shortcuts">
+        <div class="row"><span class="key" data-k="`" aria-hidden="true"><span class="cap"><span>`</span></span></span><span class="key" data-k="1" aria-hidden="true"><span class="cap"><span>1</span></span></span><span class="key" data-k="2" aria-hidden="true"><span class="cap"><span>2</span></span></span><span class="key" data-k="3" aria-hidden="true"><span class="cap"><span>3</span></span></span><span class="key" data-k="4" aria-hidden="true"><span class="cap"><span>4</span></span></span><span class="key" data-k="5" aria-hidden="true"><span class="cap"><span>5</span></span></span><span class="key" data-k="6" aria-hidden="true"><span class="cap"><span>6</span></span></span><span class="key" data-k="7" aria-hidden="true"><span class="cap"><span>7</span></span></span><span class="key" data-k="8" aria-hidden="true"><span class="cap"><span>8</span></span></span><span class="key" data-k="9" aria-hidden="true"><span class="cap"><span>9</span></span></span><span class="key" data-k="0" aria-hidden="true"><span class="cap"><span>0</span></span></span><span class="key" data-k="-" aria-hidden="true"><span class="cap"><span>-</span></span></span><span class="key" data-k="=" aria-hidden="true"><span class="cap"><span>=</span></span></span><span class="key" data-k="backspace" style="--u:2" aria-hidden="true"><span class="cap"><span>⌫</span></span></span></div>
+        <div class="row"><span class="key" data-k="tab" style="--u:1.5" aria-hidden="true"><span class="cap"><span>Tab</span></span></span><span class="key" data-k="q" aria-hidden="true"><span class="cap"><span>Q</span></span></span><span class="key" data-k="w" aria-hidden="true"><span class="cap"><span>W</span></span></span><button class="key" type="button" data-k="e" data-lang-toggle lang="fr" aria-label="Passer en français"><span class="cap"><span aria-hidden="true">E</span><small>Français</small></span></button><span class="key" data-k="r" aria-hidden="true"><span class="cap"><span>R</span></span></span><span class="key" data-k="t" aria-hidden="true"><span class="cap"><span>T</span></span></span><span class="key" data-k="y" aria-hidden="true"><span class="cap"><span>Y</span></span></span><span class="key" data-k="u" aria-hidden="true"><span class="cap"><span>U</span></span></span><span class="key" data-k="i" aria-hidden="true"><span class="cap"><span>I</span></span></span><span class="key" data-k="o" aria-hidden="true"><span class="cap"><span>O</span></span></span><a class="key" data-k="p" href="#projets"><span class="cap"><span aria-hidden="true">P</span><small>Projects</small></span></a><span class="key" data-k="[" aria-hidden="true"><span class="cap"><span>[</span></span></span><span class="key" data-k="]" aria-hidden="true"><span class="cap"><span>]</span></span></span><span class="key" style="--u:1.5" aria-hidden="true"><span class="cap"><span>\</span></span></span></div>
+        <div class="row"><span class="key" style="--u:1.75" aria-hidden="true"><span class="cap"><span>Caps</span></span></span><a class="key" data-k="a" href="#a-propos"><span class="cap"><span aria-hidden="true">A</span><small>About</small></span></a><span class="key" data-k="s" aria-hidden="true"><span class="cap"><span>S</span></span></span><span class="key" data-k="d" aria-hidden="true"><span class="cap"><span>D</span></span></span><span class="key" data-k="f" aria-hidden="true"><span class="cap"><span>F</span></span></span><a class="key" data-k="g" href="https://github.com/HugoLeSignor" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">G</span><small>GitHub</small></span></a><span class="key" data-k="h" aria-hidden="true"><span class="cap"><span>H</span></span></span><span class="key" data-k="j" aria-hidden="true"><span class="cap"><span>J</span><small>Down</small></span></span><span class="key" data-k="k" aria-hidden="true"><span class="cap"><span>K</span><small>Up</small></span></span><a class="key" data-k="l" href="https://www.linkedin.com/in/hugo-le-signor-4335b2353/" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">L</span><small>LinkedIn</small></span></a><span class="key" data-k=";" aria-hidden="true"><span class="cap"><span>;</span></span></span><span class="key" data-k="&#x27;" aria-hidden="true"><span class="cap"><span>&#x27;</span></span></span><span class="key" data-k="enter" style="--u:2.25" aria-hidden="true"><span class="cap"><span>Enter</span></span></span></div>
+        <div class="row"><span class="key" style="--u:2.25" aria-hidden="true"><span class="cap"><span>⇧</span></span></span><span class="key" data-k="z" aria-hidden="true"><span class="cap"><span>Z</span></span></span><span class="key" data-k="x" aria-hidden="true"><span class="cap"><span>X</span></span></span><a class="key" data-k="c" href="#contact"><span class="cap"><span aria-hidden="true">C</span><small>Contact</small></span></a><a class="key" data-k="v" href="assets/pdf/CV_Hugo_Le_Signor.pdf" target="_blank" rel="noopener"><span class="cap"><span aria-hidden="true">V</span><small>My CV</small></span></a><span class="key" data-k="b" aria-hidden="true"><span class="cap"><span>B</span></span></span><span class="key" data-k="n" aria-hidden="true"><span class="cap"><span>N</span></span></span><span class="key" data-k="m" aria-hidden="true"><span class="cap"><span>M</span></span></span><span class="key" data-k="," aria-hidden="true"><span class="cap"><span>,</span></span></span><span class="key" data-k="." aria-hidden="true"><span class="cap"><span>.</span></span></span><span class="key" data-k="/" aria-hidden="true"><span class="cap"><span>/</span></span></span><span class="key" style="--u:2.75" aria-hidden="true"><span class="cap"><span>⇧</span></span></span></div>
+        <div class="row"><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Ctrl</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span></span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Alt</span></span></span><span class="key" data-k=" " style="--u:6.25" aria-hidden="true"><span class="cap"><span></span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Alt</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Fn</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Menu</span></span></span><span class="key" style="--u:1.25" aria-hidden="true"><span class="cap"><span>Ctrl</span></span></span></div>
+      </div>
+      <div class="hint">
+        <p data-en="This keyboard works: press P, A or C. J and K scroll, just like in Vim.">Ce clavier fonctionne&nbsp;: appuyez sur P, A ou C. J et K défilent, comme dans Vim.</p>
+        <label><input type="checkbox" id="raccourcis" checked> <span data-en="Keyboard shortcuts on">Raccourcis clavier activés</span></label>
+      </div>
+    </div>
+  </div>
 
-                    <p>Aujourd'hui, je maîtrise des technologies comme Sass, Tailwind CSS, et je continue d'explorer de
-                        nouveaux outils pour créer des expériences web modernes et performantes. </p>
+  <main>
+    <section class="work" id="projets">
+      <div class="wrap">
+        <h2 data-en="Projects">Projets</h2>
 
-                    <p>Chaque projet est pour moi une opportunité d'apprendre, de relever de nouveaux défis et de créer
-                        des solutions qui font la différence. Je suis constamment à la recherche de nouvelles
-                        connaissances et de collaborations enrichissantes.</p>
-                </div>
-            </div>
-        </section>
-        <section id="competences" class="skills section container">
-            <div class="skills__card">
-                <h2>Compétences</h2>
-                <div class="skills__carousel">
-                    <div class="skills__track">
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation JavaScript">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation HTML5">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation CSS3">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://sass-lang.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Sass">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M12 0c6.627 0 12 5.373 12 12s-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0zM9.615 15.998c.175.645.156 1.248-.024 1.792l-.065.18c-.024.061-.052.12-.078.176-.14.29-.326.56-.555.81-.698.759-1.672 1.047-2.09.805-.45-.262-.226-1.335.584-2.19.871-.918 2.12-1.509 2.12-1.509v-.003l.108-.061zm9.911-10.861c-.542-2.133-4.077-2.834-7.422-1.645-1.989.707-4.144 1.818-5.693 3.267C4.568 8.48 4.275 9.98 4.396 10.607c.427 2.211 3.457 3.657 4.703 4.73v.006c-.367.18-3.056 1.529-3.686 2.925-.675 1.47.105 2.521.615 2.655 1.575.436 3.195-.36 4.065-1.649.84-1.261.766-2.881.404-3.676.496-.135 1.08-.195 1.83-.104 2.101.24 2.521 1.56 2.43 2.1-.09.539-.523.854-.674.944-.15.091-.195.12-.181.181.015.09.091.09.21.075.165-.03 1.096-.45 1.141-1.471.045-1.29-1.186-2.729-3.375-2.7-.9.016-1.471.091-1.875.256-.03-.045-.061-.075-.105-.105-1.35-1.455-3.855-2.475-3.75-4.41.03-.705.285-2.564 4.8-4.814 3.705-1.846 6.661-1.335 7.171-.21.733 1.604-1.576 4.59-5.431 5.024-1.47.165-2.235-.404-2.431-.615-.209-.225-.239-.24-.314-.194-.12.06-.045.255 0 .375.12.3.585.825 1.396 1.095.704.225 2.43.359 4.5-.45 2.324-.899 4.139-3.405 3.614-5.505l.073.067z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Tailwind CSS">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Node.js">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Node.js</title>
-                                    <path
-                                        d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Git">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Git</title>
-                                    <path
-                                        d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://neovim.io/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Neovim">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Neovim</title>
-                                    <path
-                                        d="M2.214 4.954v13.615L7.655 24V10.314L3.312 3.845 2.214 4.954zm4.999 17.98l-4.557-4.548V5.136l.59-.596 3.967 5.908v12.485zm14.573-4.457l-.862.937-4.24-6.376V0l5.068 5.092.034 13.385zM7.431.001l12.998 19.835-3.637 3.637L3.787 3.683 7.43 0z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Site Figma">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Figma</title>
-                                    <path
-                                        d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <!-- Duplicate for seamless loop -->
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/JavaScript" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation JavaScript">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>JavaScript</title>
-                                    <path
-                                        d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/HTML" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation HTML5">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>HTML5</title>
-                                    <path
-                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://developer.mozilla.org/fr/docs/Web/CSS" target="_blank"
-                                rel="noopener noreferrer" aria-label="Documentation CSS3">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>CSS3</title>
-                                    <path
-                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://sass-lang.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Sass">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Sass</title>
-                                    <path
-                                        d="M12 0c6.627 0 12 5.373 12 12s-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0zM9.615 15.998c.175.645.156 1.248-.024 1.792l-.065.18c-.024.061-.052.12-.078.176-.14.29-.326.56-.555.81-.698.759-1.672 1.047-2.09.805-.45-.262-.226-1.335.584-2.19.871-.918 2.12-1.509 2.12-1.509v-.003l.108-.061zm9.911-10.861c-.542-2.133-4.077-2.834-7.422-1.645-1.989.707-4.144 1.818-5.693 3.267C4.568 8.48 4.275 9.98 4.396 10.607c.427 2.211 3.457 3.657 4.703 4.73v.006c-.367.18-3.056 1.529-3.686 2.925-.675 1.47.105 2.521.615 2.655 1.575.436 3.195-.36 4.065-1.649.84-1.261.766-2.881.404-3.676.496-.135 1.08-.195 1.83-.104 2.101.24 2.521 1.56 2.43 2.1-.09.539-.523.854-.674.944-.15.091-.195.12-.181.181.015.09.091.09.21.075.165-.03 1.096-.45 1.141-1.471.045-1.29-1.186-2.729-3.375-2.7-.9.016-1.471.091-1.875.256-.03-.045-.061-.075-.105-.105-1.35-1.455-3.855-2.475-3.75-4.41.03-.705.285-2.564 4.8-4.814 3.705-1.846 6.661-1.335 7.171-.21.733 1.604-1.576 4.59-5.431 5.024-1.47.165-2.235-.404-2.431-.615-.209-.225-.239-.24-.314-.194-.12.06-.045.255 0 .375.12.3.585.825 1.396 1.095.704.225 2.43.359 4.5-.45 2.324-.899 4.139-3.405 3.614-5.505l.073.067z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Tailwind CSS">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Tailwind CSS</title>
-                                    <path
-                                        d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Node.js">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Node.js</title>
-                                    <path
-                                        d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Git">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Git</title>
-                                    <path
-                                        d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.6-.401-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://neovim.io/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Documentation Neovim">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Neovim</title>
-                                    <path
-                                        d="M2.214 4.954v13.615L7.655 24V10.314L3.312 3.845 2.214 4.954zm4.999 17.98l-4.557-4.548V5.136l.59-.596 3.967 5.908v12.485zm14.573-4.457l-.862.937-4.24-6.376V0l5.068 5.092.034 13.385zM7.431.001l12.998 19.835-3.637 3.637L3.787 3.683 7.43 0z" />
-                                </svg>
-                            </a>
-                        </div>
-                        <div class="skills__item">
-                            <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer"
-                                aria-label="Site Figma">
-                                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <title>Figma</title>
-                                    <path
-                                        d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <article class="big">
+          <figure>
+            <img src="assets/images/gamevault.webp" width="1280" height="800" alt="Maquette de la page d’accueil de GameVault&nbsp;: recherche de jeux et parties en cours" data-en-alt="Mockup of the GameVault home page: game search and games in progress">
+            <figcaption data-en="My mockup of the home page">Ma maquette de la page d’accueil</figcaption>
+          </figure>
+          <div>
+            <h3>GameVault</h3>
+            <p data-en="A platform to track your video game collection, rate games and share reviews with other players. Solo project for my DWWM certification (French web developer qualification), 2026.">Une plateforme pour suivre sa collection de jeux vidéo, les noter et partager ses avis avec d’autres joueurs. Projet individuel de ma certification DWWM, en 2026.</p>
+            <ul class="facts">
+              <li data-en="Catalogue powered by the IGDB API, with Twitch OAuth2 authentication">Catalogue alimenté par l’API IGDB, avec authentification OAuth2 Twitch</li>
+              <li data-en="Personal collection: five statuses, favourites, play time and statistics">Collection personnelle&nbsp;: cinq statuts, favoris, temps de jeu et statistiques</li>
+              <li data-en="Reviews, player follows and notifications">Avis, abonnements entre joueurs et notifications</li>
+              <li data-en="Admin area: games, users, review moderation">Administration&nbsp;: jeux, utilisateurs, modération des avis</li>
+            </ul>
+            <p class="tech">PHP 8.2, Symfony 7.4, Doctrine, MySQL, Twig, SCSS</p>
+            <div class="links"><a class="main" href="https://github.com/HugoLeSignor/Projet-EPCF2-GameVault" target="_blank" rel="noopener" data-en="View the GameVault code">Voir le code de GameVault</a></div>
+          </div>
+        </article>
 
-        <section id="portfolio" class="portfolio section container">
-            <h2>Portfolio</h2>
-            <div class="portfolio__grid">
-                <a href="https://hugolesignor.github.io/Project-Instadog/index.html" target="_blank"
-                    rel="noopener noreferrer" class="portfolio__item">
-                    <div class="portfolio__image">
-                        <img src="assets/images/instadog-screenshot.png" alt="Capture d'écran Instadog" loading="lazy">
-                        <p class="portfolio__fallback-text">Instadog</p>
-                    </div>
-                    <h3>Instadog</h3>
-                    <p class="portfolio__description">Réseau social inspiré d'Instagram dédié aux chiens. Partagez les
-                        moments de vos compagnons à quatre pattes !</p>
-                    <div class="portfolio__technologies">
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>HTML5</title>
-                            <path
-                                d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
-                        </svg>
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>Tailwind CSS</title>
-                            <path
-                                d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
-                        </svg>
-                    </div>
-                </a>
-                <a href="https://ohm-sweet-ohm-iota.vercel.app/#" target="_blank" rel="noopener noreferrer"
-                    class="portfolio__item">
-                    <div class="portfolio__image">
-                        <img src="assets/images/ohm-sweet-ohm-screenshot.png" alt="Capture d'écran Ohm Sweet Ohm"
-                            loading="lazy">
-                        <p class="portfolio__fallback-text">Ohm Sweet Ohm</p>
-                    </div>
-                    <h3>Ohm Sweet Ohm</h3>
-                    <p class="portfolio__description">Plateforme de bien-être mental avec des conseils, exercices de
-                        relaxation et journal de gratitude.</p>
-                    <div class="portfolio__technologies">
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>HTML5</title>
-                            <path
-                                d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
-                        </svg>
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>Tailwind CSS</title>
-                            <path
-                                d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" />
-                        </svg>
-                    </div>
-                </a>
-                <a href="https://hugolesignor.github.io/Projet-Magic/" target="_blank" rel="noopener noreferrer"
-                    class="portfolio__item">
-                    <div class="portfolio__image">
-                        <img src="assets/images/magic-screenshot.png" alt="Capture d'écran Magic" loading="lazy">
-                        <p class="portfolio__fallback-text">Magic The Gathering</p>
-                    </div>
-                    <h3>Magic The Gathering</h3>
-                    <p class="portfolio__description">Un site dédié à Magic: The Gathering, proposant des actualités,
-                        des produits et des informations sur le jeu.</p>
-                    <div class="portfolio__technologies">
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>HTML5</title>
-                            <path
-                                d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
-                        </svg>
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <title>Sass</title>
-                            <path
-                                d="M12 0c6.627 0 12 5.373 12 12s-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0zM9.615 15.998c.175.645.156 1.248-.024 1.792l-.065.18c-.024.061-.052.12-.078.176-.14.29-.326.56-.555.81-.698.759-1.672 1.047-2.09.805-.45-.262-.226-1.335.584-2.19.871-.918 2.12-1.509 2.12-1.509v-.003l.108-.061zm9.911-10.861c-.542-2.133-4.077-2.834-7.422-1.645-1.989.707-4.144 1.818-5.693 3.267C4.568 8.48 4.275 9.98 4.396 10.607c.427 2.211 3.457 3.657 4.703 4.73v.006c-.367.18-3.056 1.529-3.686 2.925-.675 1.47.105 2.521.615 2.655 1.575.436 3.195-.36 4.065-1.649.84-1.261.766-2.881.404-3.676.496-.135 1.08-.195 1.83-.104 2.101.24 2.521 1.56 2.43 2.1-.09.539-.523.854-.674.944-.15.091-.195.12-.181.181.015.09.091.09.21.075.165-.03 1.096-.45 1.141-1.471.045-1.29-1.186-2.729-3.375-2.7-.9.016-1.471.091-1.875.256-.03-.045-.061-.075-.105-.105-1.35-1.455-3.855-2.475-3.75-4.41.03-.705.285-2.564 4.8-4.814 3.705-1.846 6.661-1.335 7.171-.21.733 1.604-1.576 4.59-5.431 5.024-1.47.165-2.235-.404-2.431-.615-.209-.225-.239-.24-.314-.194-.12.06-.045.255 0 .375.12.3.585.825 1.396 1.095.704.225 2.43.359 4.5-.45 2.324-.899 4.139-3.405 3.614-5.505l.073.067z" />
-                        </svg>
-                    </div>
-                </a>
+        <article class="big">
+          <figure>
+            <img src="assets/images/darkest-fight-arena.webp" width="1280" height="800" loading="lazy" alt="Page des héros de Darkest Fight Arena avec trois personnages et leurs statistiques" data-en-alt="Darkest Fight Arena heroes page showing three characters and their stats">
+            <figcaption data-en="The live heroes page. Artwork from Darkest Dungeon, non-commercial training project.">La page des héros, en ligne. Univers visuel de Darkest Dungeon, projet de formation non commercial.</figcaption>
+          </figure>
+          <div>
+            <h3>Darkest Fight Arena</h3>
+            <p data-en="An auto-battler you play in the browser: build a team of three heroes, find an opponent, and the fight plays out turn by turn. Built by a team of three in February 2026.">Un jeu de combat automatique jouable dans le navigateur&nbsp;: on compose une équipe de trois héros, on trouve un adversaire, le combat se joue tour par tour. Réalisé à trois en février 2026.</p>
+            <ul class="facts">
+              <li data-en="Player matchmaking, plus fights against a random team">Matchmaking entre joueurs et combats contre une équipe aléatoire</li>
+              <li data-en="16 character synergies, cooldowns, effects and animations">16 synergies entre personnages, temps de recharge, effets et animations</li>
+              <li data-en="Friends list, messaging and reporting">Liste d’amis, messagerie et signalements</li>
+              <li data-en="I authored most of the commits in the repository">J’ai signé la majorité des commits du dépôt</li>
+            </ul>
+            <p class="tech">PHP, Symfony 6.4, Doctrine, JavaScript, SCSS</p>
+            <div class="links">
+              <a class="main" href="http://darkest-fight-arena.sc7duyo5958.universe.wf/" target="_blank" rel="noopener" data-en="Play online">Jouer en ligne</a>
+              <a href="https://github.com/HugoLeSignor/Projet-StarGuardian_AutoBattler" target="_blank" rel="noopener" data-en="View the code">Voir le code</a>
             </div>
-        </section>
+          </div>
+        </article>
 
-        <section id="contact" class="contact section container">
-            <h2>Contactez-moi</h2>
-            <div class="contact__content">
-                <div class="contact__info">
-                    <p>Vous avez un projet en tête ? N'hésitez pas à me contacter !</p>
-                    <div class="contact__links">
-                        <a href="mailto:hugo.lesignor@gmail.com" class="contact__link">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                                <polyline points="22,6 12,13 2,6" />
-                            </svg>
-                        </a>
-                        <a href="https://github.com/HugoLeSignor" target="_blank" rel="noopener noreferrer"
-                            class="contact__link">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/hugo-le-signor-4335b2353/" target="_blank"
-                            rel="noopener noreferrer" class="contact__link">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>© 2025 Hugo Le Signor</p>
-    </footer>
-    <script src="assets/js/script.js" defer></script>
+        <h2 class="next" data-en="Front-end builds">Intégrations</h2>
+        <div class="small">
+          <article>
+            <img src="assets/images/ohm-sweet-ohm.webp" width="960" height="510" loading="lazy" alt="Page d’accueil d’Ohm Sweet Ohm" data-en-alt="Ohm Sweet Ohm home page">
+            <h3>Ohm Sweet Ohm</h3>
+            <p data-en="A mental wellbeing site with advice, relaxation and a gratitude journal. Built by a team of three in four days.">Site de bien-être mental&nbsp;: conseils, relaxation et journal de gratitude. Réalisé à trois en quatre jours.</p>
+            <p class="tech">HTML, Tailwind CSS</p>
+            <div class="links"><a href="https://ohm-sweet-ohm-iota.vercel.app/" target="_blank" rel="noopener" data-en="Visit the site">Visiter le site</a><a href="https://github.com/HugoLeSignor/Ohm-Sweet-Ohm" target="_blank" rel="noopener">Code</a></div>
+          </article>
+          <article>
+            <img src="assets/images/instadog.webp" width="960" height="510" loading="lazy" alt="Fil d’actualité d’Instadog" data-en-alt="Instadog news feed">
+            <h3>Instadog</h3>
+            <p data-en="The interface of a social network for dogs: feed, profile, messages and notifications.">L’interface d’un réseau social pour chiens&nbsp;: fil, profil, messages et notifications.</p>
+            <p class="tech">HTML, Tailwind CSS</p>
+            <div class="links"><a href="https://hugolesignor.github.io/Project-Instadog/index.html" target="_blank" rel="noopener" data-en="Visit the site">Visiter le site</a><a href="https://github.com/HugoLeSignor/Project-Instadog" target="_blank" rel="noopener">Code</a></div>
+          </article>
+          <article>
+            <img src="assets/images/magic.webp" width="960" height="510" loading="lazy" alt="Page d’accueil du site Magic: The Gathering" data-en-alt="Home page of the Magic: The Gathering site">
+            <h3>Magic: The Gathering</h3>
+            <p data-en="A landing page for the game, written in Sass and organised into partials.">Une page de présentation du jeu, écrite en Sass avec une architecture en partiels.</p>
+            <p class="tech">HTML, Sass</p>
+            <div class="links"><a href="https://hugolesignor.github.io/Projet-Magic/" target="_blank" rel="noopener" data-en="Visit the site">Visiter le site</a><a href="https://github.com/HugoLeSignor/Projet-Magic" target="_blank" rel="noopener">Code</a></div>
+          </article>
+        </div>
+        <p class="also"><span data-en="There is also">Il y a aussi</span> <a href="https://github.com/HugoLeSignor/RubiksCube-Collection-Symfony" target="_blank" rel="noopener" data-en="a Rubik’s Cube collection manager">un gestionnaire de collection de Rubik’s Cubes</a> <span data-en="built with Symfony, with ratings and comments, and the rest of my exercises">sous Symfony, avec notes et commentaires, et le reste de mes exercices</span> <a href="https://github.com/HugoLeSignor?tab=repositories" target="_blank" rel="noopener" data-en="on GitHub">sur GitHub</a>.</p>
+      </div>
+    </section>
+
+    <section class="me" id="a-propos">
+      <div class="wrap">
+        <h2 data-en="What I use, and where">Ce que j’utilise, et où</h2>
+        <dl class="stack">
+          <div><dt data-en="PHP and Symfony">PHP et Symfony</dt><dd data-en="GameVault, Darkest Fight Arena, Rubik’s Cube collection">GameVault, Darkest Fight Arena, collection de Rubik’s Cubes</dd></div>
+          <div><dt data-en="MySQL and Doctrine">MySQL et Doctrine</dt><dd data-en="The same projects: entities, relations, migrations">Les mêmes projets&nbsp;: entités, relations, migrations</dd></div>
+          <div><dt>JavaScript</dt><dd data-en="Combat display engine and messaging in Darkest Fight Arena">Moteur d’affichage des combats et messagerie de Darkest Fight Arena</dd></div>
+          <div><dt data-en="Sass and Tailwind CSS">Sass et Tailwind CSS</dt><dd data-en="Sass on GameVault and Magic, Tailwind on Instadog and Ohm Sweet Ohm">Sass sur GameVault et Magic, Tailwind sur Instadog et Ohm Sweet Ohm</dd></div>
+          <div><dt data-en="Git and GitHub">Git et GitHub</dt><dd data-en="Branches and pull requests on team projects">Branches et pull requests sur les projets d’équipe</dd></div>
+        </dl>
+
+        <div class="two">
+          <div>
+            <h2 data-en="About">À propos</h2>
+            <p data-en="I completed the Web and Mobile Web Developer programme at Talis Business School in Périgueux. There I built sites and applications from front end to database, both solo and in a team.">J’ai terminé la formation Développeur Web et Web Mobile à la Talis Business School de Périgueux. J’y ai construit des sites et des applications de l’intégration à la base de données, seul comme en équipe.</p>
+            <p data-en="Outside of code, I’m learning guitar, getting to grips with Neovim, and taking a close interest in keyboards.">En dehors du code, j’apprends la guitare, j’apprivoise Neovim et je m’intéresse de près aux claviers.</p>
+          </div>
+          <div>
+            <h2 data-en="Background">Parcours</h2>
+            <ul class="path">
+              <li><b>2025-2026</b><div data-en="Web and Mobile Web Developer">Développeur Web et Web Mobile<span>Talis Business School, Périgueux</span></div></li>
+              <li><b>2024</b><div data-en="Front-end development">Développement front-end<span data-en="OpenClassrooms, courses taken from March to November">OpenClassrooms, cours suivis de mars à novembre</span></div></li>
+              <li><b>2023</b><div data-en="Records assistant">Assistant aux archives<span data-en="Hôpital Privé Francheville: digitisation, databases, confidentiality">Hôpital Privé Francheville&nbsp;: numérisation, bases de données, confidentialité</span></div></li>
+              <li><b>2019</b><div data-en="Baccalauréat STI2D (technology and engineering)">Baccalauréat STI2D<span>Lycée Albert Claveille</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p data-en="I’m looking for a work-study position (alternance) in web development, preferably remote. Write to me, I’d be glad to talk.">Je cherche une alternance en développement web, de préférence à distance. Écrivez-moi, je serai ravi d’en parler.</p>
+      <a class="mail" href="mailto:hugo.lesignor@gmail.com">hugo.lesignor@gmail.com</a>
+      <div class="links">
+        <button type="button" id="copier" data-en="Copy address">Copier l’adresse</button>
+        <a href="assets/pdf/CV_Hugo_Le_Signor.pdf" target="_blank" rel="noopener" data-en="My CV (PDF, in French)">Mon CV (PDF)</a>
+        <a href="https://github.com/HugoLeSignor" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/hugo-le-signor-4335b2353/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <footer>© 2026 Hugo Le Signor</footer>
+    </div>
+  </section>
+
+  <script src="assets/js/script.js"></script>
 </body>
-
 </html>

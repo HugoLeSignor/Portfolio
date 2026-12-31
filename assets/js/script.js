@@ -47,7 +47,7 @@
   // Langue : le français est dans le HTML, l'anglais dans les attributs data-en
   const english = {
     title: 'Hugo Le Signor, PHP and Symfony web developer',
-    description: 'Portfolio of Hugo Le Signor, full-stack web developer in Dordogne, France. Symfony, PHP and JavaScript projects: GameVault, Darkest Fight Arena.',
+    description: 'Portfolio of Hugo Le Signor, full-stack web developer in France. Symfony, PHP and JavaScript projects: GameVault, Darkest Fight Arena.',
   }
   const description = document.querySelector('meta[name="description"]')
   const french = { title: document.title, description: description.content }

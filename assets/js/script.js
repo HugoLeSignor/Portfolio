@@ -95,6 +95,14 @@
   try { wanted ??= localStorage.getItem('lang') } catch {}
   if (wanted === 'en') setLang('en')
 
+  // Le nom n'apparaît dans la barre qu'une fois le grand titre passé
+  const bar = document.querySelector('.bar')
+  const titleObserver = new IntersectionObserver(
+    ([entry]) => bar.classList.toggle('at-top', entry.isIntersecting),
+    { rootMargin: '-60px 0px 0px' }
+  )
+  titleObserver.observe(document.querySelector('h1'))
+
   // Copie de l'adresse e-mail
   copy.addEventListener('click', async () => {
     const label = copy.firstChild

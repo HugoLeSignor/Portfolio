@@ -15,7 +15,7 @@
   --serif:Spectral,Georgia,serif;
 }
 *,*::before,*::after{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
 body{margin:0;background:var(--amber);color:var(--ink);font:18px/1.6 var(--serif);overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
 ul{list-style:none}
@@ -29,18 +29,28 @@ h3{font:700 clamp(25px,2.8vw,34px)/1.1 var(--mono);font-stretch:112%;letter-spac
 .skip:focus{left:16px;top:16px;z-index:5;background:var(--ink);color:#fff;padding:10px 16px}
 
 /* En-tête */
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding-block:14px;font:600 18px/1.2 var(--mono)}
+.bar{position:sticky;top:0;z-index:4;background:var(--amber);box-shadow:0 2px 0 var(--ink)}
+.bar.at-top{box-shadow:none}
+.bar.at-top .home{visibility:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:0 28px;padding-block:8px;font:600 18px/1.2 var(--mono)}
 .top ul{display:flex;flex-wrap:wrap;gap:0 26px}
 .top a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .top a:hover{text-decoration:underline}
 .top nav{margin-left:auto}
 .lang{min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:7px;background:none;color:inherit;font:inherit;cursor:pointer}
 .lang:hover{background:var(--ink);color:var(--amber)}
-@media(max-width:640px){.top nav{order:3;width:100%;margin:0}}
+@media(max-width:640px){
+  .home{display:none!important}
+  .top{font-size:15px;gap:10px}
+  .top nav{margin:0}
+  .top ul{flex-wrap:nowrap;gap:clamp(12px,4vw,22px)}
+  .top li{flex:none}
+  .lang{padding:0 8px;flex:none}
+}
 
 /* Accueil */
 .hero{background:linear-gradient(var(--amber) 0 78%,var(--night) 78%)}
-.hero h1{font:800 clamp(40px,8.3vw,112px)/.95 var(--mono);font-stretch:150%;letter-spacing:-.055em;margin-top:clamp(18px,3vw,36px)}
+.hero h1{font:800 clamp(40px,8.3vw,112px)/.95 var(--mono);font-stretch:150%;letter-spacing:-.055em;margin-top:0;padding-top:clamp(18px,3vw,36px)}
 .hero .lead{max-width:44ch;margin-block:20px clamp(28px,4vw,44px);font-size:clamp(19px,1.9vw,24px);line-height:1.45}
 
 /* Clavier */
